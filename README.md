@@ -1,2 +1,66 @@
-# davis-tv-android
-The greatest IPTV player of all time, for Android TV and NVIDIA Shield. Pause, rewind and record live TV, all from the remote. Works with your own Xtream Codes login.
+# Davis TV for Android TV
+
+**The greatest IPTV player of all time, now on the big TV.** (According to Davis. Try it and argue with him.)
+
+Davis TV turns your IPTV subscription into a proper TV experience on an NVIDIA Shield or other Android TV box. It's built for the remote, so you never need a mouse or a keyboard. Free, with no ads.
+
+### [⬇ Download Davis TV for Android TV](https://github.com/davis422/davis-tv-android/releases/latest)
+
+![The Davis TV guide with a channel playing in the corner](picture-guide.png)
+
+## What makes it great
+
+- **Made for the remote.** Every screen works with the arrows, OK and Back.
+- **A real TV guide.** Your place stays in the middle of the screen and the channels slide past it.
+- **Pause and rewind live TV.** Turn on DVR and never miss a play.
+- **Record it.** Save shows to the box, a USB drive, or a shared folder on a PC or NAS at home.
+- **Only the channels you care about.** Pick the categories you want and hide the rest.
+- **Movies and series too.** Pick up where you left off.
+- **Type on your phone.** Enter your login on your phone instead of hunting for letters with the remote.
+- **Updates itself.** When there's a new version, it downloads right from the app.
+
+## See it in action
+
+**Live TV, paused, rewound and recording**
+
+![A football game a few seconds behind live, with the recording light on](picture-rewind.png)
+
+**Your recordings**
+
+![The list of recordings](picture-recordings.png)
+
+**Movies and series**
+
+![The movie wall](picture-movies.png)
+
+*The channels, shows and movies in these pictures are made up for the demo.*
+
+## Get started
+
+1. Get the APK from the [latest release](https://github.com/davis422/davis-tv-android/releases/latest) onto your box, with a USB stick or an app like Downloader, and open it.
+2. If Android asks, allow installs from the app you opened it with.
+3. Sign in with the Xtream Codes login from your IPTV provider: server, username and password.
+4. Pick your categories and start watching.
+
+## DVR
+
+DVR is off until you want it. Go to **Settings**, then **DVR**, and choose where recordings go.
+
+- HD uses about 2 to 4 GB an hour, so a USB drive or a network folder is best for boxes with little storage.
+- For a **network folder**, share a folder on your PC or NAS first, with read and write turned on. The computer has to be on while you record.
+- Recordings on the box or a USB drive are removed if you uninstall the app.
+
+| Do this | To get this |
+| --- | --- |
+| Play / pause | Pause live TV |
+| Rewind / fast forward | Skip 10 seconds, hold to go faster |
+| OK, then down to the bar, then left or right | Skip, if your remote has no rewind button |
+| OK, then Record | Record what you're watching |
+| Hold OK on a channel in the guide | Record it, or add it to favorites |
+
+## Good to know
+
+- **Davis TV is only the player.** It doesn't come with any channels, movies or subscriptions. You need your own IPTV service that gives you an Xtream Codes login.
+- Pause, rewind and recording work on most live channels, but a few stream types don't support them.
+- Recording one channel while watching another uses two of your provider's streams.
+- On a Windows PC? Get [Davis TV for Windows](https://github.com/davis422/davis-tv).
