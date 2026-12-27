@@ -63,4 +63,5 @@ DVR is off until you want it. Go to **Settings**, then **DVR**, and choose where
 - **Davis TV is only the player.** It doesn't come with any channels, movies or subscriptions. You need your own IPTV service that gives you an Xtream Codes login.
 - Pause, rewind and recording work on most live channels, but a few stream types don't support them.
 - Recording one channel while watching another uses two of your provider's streams.
-- On a Windows PC? Get [Davis TV for Windows](https://github.com/davis422/davis-tv).
+- Something not working? Go to **Settings**, then **Report a problem**. The report doesn't include your login.
+- On a Windows PC? Get [Davis TV for Windows](https://github.com/davis422/davis-tv). On your phone? Get [Davis TV for Android phones](https://github.com/davis422/davis-tv-phone).
