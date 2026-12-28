@@ -13,7 +13,7 @@ Davis TV turns your IPTV subscription into a proper TV experience on an NVIDIA S
 - **Made for the remote.** Every screen works with the arrows, OK and Back. Hold Back in the guide to jump to full screen on what you're watching.
 - **A real TV guide.** Your place stays in the middle of the screen and the channels slide past it.
 - **Pause and rewind live TV.** Turn on DVR and never miss a play.
-- **Record it.** Save shows to the box, a USB drive, or a shared folder on a PC or NAS at home.
+- **Record it, now or later.** Pick a show in the guide and it records by itself. Save to the box, a USB drive, or a shared folder on a PC or NAS at home.
 - **Only the channels you care about.** Pick the categories you want and hide the rest.
 - **Movies and series too.** Pick up where you left off.
 - **Type on your phone.** Enter your login on your phone instead of hunting for letters with the remote.
@@ -48,6 +48,8 @@ DVR is off until you want it. Go to **Settings**, then **DVR**, and choose where
 
 - HD uses about 2 to 4 GB an hour, so a USB drive or a network folder is best for boxes with little storage.
 - For a **network folder**, share a folder on your PC or NAS first, with read and write turned on. The computer has to be on while you record.
+- **Scheduled recordings** start 1 minute early and end 3 minutes late, and you can change both in Settings. See or cancel them on the Recordings page.
+- Leave the box plugged in and online. It can be asleep, but some boxes may not wake up in time, so try a short one first.
 - Recordings on the box or a USB drive are removed if you uninstall the app.
 
 | Do this | To get this |
@@ -56,6 +58,7 @@ DVR is off until you want it. Go to **Settings**, then **DVR**, and choose where
 | Rewind / fast forward | Skip 10 seconds, hold to go faster |
 | OK, then down to the bar, then left or right | Skip, if your remote has no rewind button |
 | OK, then Record | Record what you're watching |
+| OK on a later show in the guide | Schedule it to record |
 | Hold OK on a channel in the guide | Record it, or add it to favorites |
 
 ## Good to know
