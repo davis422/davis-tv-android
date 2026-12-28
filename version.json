@@ -1,7 +1,7 @@
 {
-  "version": "2.1.0",
-  "notes": "A Report a problem page in Settings, so it's easier to tell us what went wrong.",
-  "url": "https://github.com/davis422/davis-tv-android/releases/download/v2.1.0/DavisTV-DVR-2.1.apk",
-  "sha256": "3688e7ee802688ed64750982ee475b1866ac806f978503cb9f83f15448e309ee",
+  "version": "2.2.0",
+  "notes": "Hold Back in the guide to jump to full screen on the channel you're watching.",
+  "url": "https://github.com/davis422/davis-tv-android/releases/download/v2.2.0/DavisTV-DVR-2.2.apk",
+  "sha256": "31a987acad0024ba48ac3b90822c6c776822024a62dee332b194b5a58b67ed4c",
   "size": 8975998
 }

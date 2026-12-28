@@ -10,7 +10,7 @@ Davis TV turns your IPTV subscription into a proper TV experience on an NVIDIA S
 
 ## What makes it great
 
-- **Made for the remote.** Every screen works with the arrows, OK and Back.
+- **Made for the remote.** Every screen works with the arrows, OK and Back. Hold Back in the guide to jump to full screen on what you're watching.
 - **A real TV guide.** Your place stays in the middle of the screen and the channels slide past it.
 - **Pause and rewind live TV.** Turn on DVR and never miss a play.
 - **Record it.** Save shows to the box, a USB drive, or a shared folder on a PC or NAS at home.
