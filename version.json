@@ -1,7 +1,7 @@
 {
-  "version": "2.3.0",
-  "notes": "Schedule recordings: pick a later show in the guide, press OK and choose Record this show.",
-  "url": "https://github.com/davis422/davis-tv-android/releases/download/v2.3.0/DavisTV-DVR-2.3.apk",
-  "sha256": "a744a418f63e15f3ca9aebd51d56cb27ed883f7054b41599a0356c7cb80d0b55",
-  "size": 8988286
+  "version": "2.4.0",
+  "notes": "A much faster guide. It downloads the whole thing, saves it on the box and refreshes every 12 hours.",
+  "url": "https://github.com/davis422/davis-tv-android/releases/download/v2.4.0/DavisTV-DVR-2.4.apk",
+  "sha256": "99838f042d3c880554c6ed7391f840a4e179ce265b2d612fffe2e7989f4ddd2a",
+  "size": 9000574
 }
