@@ -17,6 +17,7 @@ Davis TV turns your IPTV subscription into a proper TV experience on an NVIDIA S
 - **Only the channels you care about.** Pick the categories you want and hide the rest.
 - **Movies and series too.** A to Z, with search, sorting and a quick jump to any letter. Pick up where you left off.
 - **Type on your phone.** Enter your login on your phone instead of hunting for letters with the remote.
+- **Brings dead channels back.** If a channel goes down, it tries five times, then checks again every 10 minutes until it's back, even with nobody home.
 - **Updates itself.** When there's a new version, it downloads right from the app.
 
 ## See it in action
