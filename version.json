@@ -1,7 +1,7 @@
 {
-  "version": "2.4.0",
-  "notes": "A much faster guide. It downloads the whole thing, saves it on the box and refreshes every 12 hours.",
-  "url": "https://github.com/davis422/davis-tv-android/releases/download/v2.4.0/DavisTV-DVR-2.4.apk",
-  "sha256": "99838f042d3c880554c6ed7391f840a4e179ce265b2d612fffe2e7989f4ddd2a",
-  "size": 9000574
+  "version": "2.5.0",
+  "notes": "Movies and series from A to Z, with search, sorting and jump to a letter. Choosing categories is much faster.",
+  "url": "https://github.com/davis422/davis-tv-android/releases/download/v2.5.0/DavisTV-DVR-2.5.apk",
+  "sha256": "4dbfb99ba0c6468b7ae4460447d05e040f54966e978fe8b33c48b1dd0306a5ae",
+  "size": 9049726
 }

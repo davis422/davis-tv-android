@@ -15,7 +15,7 @@ Davis TV turns your IPTV subscription into a proper TV experience on an NVIDIA S
 - **Pause and rewind live TV.** Turn on DVR and never miss a play.
 - **Record it, now or later.** Pick a show in the guide and it records by itself. Save to the box, a USB drive, or a shared folder on a PC or NAS at home.
 - **Only the channels you care about.** Pick the categories you want and hide the rest.
-- **Movies and series too.** Pick up where you left off.
+- **Movies and series too.** A to Z, with search, sorting and a quick jump to any letter. Pick up where you left off.
 - **Type on your phone.** Enter your login on your phone instead of hunting for letters with the remote.
 - **Updates itself.** When there's a new version, it downloads right from the app.
 
@@ -60,6 +60,8 @@ DVR is off until you want it. Go to **Settings**, then **DVR**, and choose where
 | OK, then Record | Record what you're watching |
 | OK on a later show in the guide | Schedule it to record |
 | Hold OK on a channel in the guide | Record it, or add it to favorites |
+| Up from the top row of posters | Search or sort movies and series |
+| Right past the last poster in a row | Jump to a letter |
 
 ## Good to know
 
