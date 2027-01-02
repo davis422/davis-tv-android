@@ -1,12 +1,14 @@
-# Davis TV for Android TV
+# Davis TV: free IPTV player for Android TV and NVIDIA Shield
 
 **The greatest IPTV player of all time, now on the big TV.** (According to Davis. Try it and argue with him.)
 
-Davis TV turns your IPTV subscription into a proper TV experience on an NVIDIA Shield or other Android TV box. It's built for the remote, so you never need a mouse or a keyboard. Free, with no ads.
+Davis TV turns your IPTV subscription into a proper TV experience on an NVIDIA Shield or other Android TV box. It's built for the remote, so you never need a mouse or a keyboard. Free, with no ads. Sign in with Xtream Codes, a portal and MAC address (Stalker or MAG), or an M3U playlist link.
 
 ### [⬇ Download Davis TV for Android TV](https://github.com/davis422/davis-tv-android/releases/latest)
 
 ![The Davis TV guide with a channel playing in the corner](picture-guide.png)
+
+**Like it?** Tap the star at the top of this page. It helps other people find it. Ideas and problems are welcome [here](https://github.com/davis422/davis-tv-android/issues).
 
 ## What makes it great
 
@@ -72,4 +74,5 @@ DVR is off until you want it. Go to **Settings**, then **DVR**, and choose where
 - Recording one channel while watching another uses two of your provider's streams.
 - **To add another playlist,** go to **Settings**, then **Playlists**. Once you have two, a **Playlists** button shows up in the menu.
 - Something not working? Go to **Settings**, then **Report a problem**. The report doesn't include your login.
+- Want YouTube in the same app? Get [SmartTube + Davis TV](https://github.com/davis422/davis-tv-smarttube). It can show a YouTube video and a channel at the same time.
 - On a Windows PC? Get [Davis TV for Windows](https://github.com/davis422/davis-tv). On your phone? Get [Davis TV for Android phones](https://github.com/davis422/davis-tv-phone).
