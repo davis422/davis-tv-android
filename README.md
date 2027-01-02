@@ -17,6 +17,7 @@ Davis TV turns your IPTV subscription into a proper TV experience on an NVIDIA S
 - **Pause and rewind live TV.** Turn on DVR and never miss a play.
 - **Record it, now or later.** Pick a show in the guide and it records by itself. Save to the box, a USB drive, or a shared folder on a PC or NAS at home.
 - **Only the channels you care about.** Pick the categories you want and hide the rest.
+- **Reminders.** Pick a later show in the guide and it tells you when it's starting, then changes the channel for you.
 - **More than one playlist.** Save as many as you want and switch without signing in again. Each keeps its own favorites, categories and guide.
 - **Movies and series too.** A to Z, with search, sorting and a quick jump to any letter. Pick up where you left off.
 - **Type on your phone.** Scan the QR code on the screen and paste your login from your phone instead of hunting for letters with the remote.
@@ -62,7 +63,7 @@ DVR is off until you want it. Go to **Settings**, then **DVR**, and choose where
 | Rewind / fast forward | Skip 10 seconds, hold to go faster |
 | OK, then down to the bar, then left or right | Skip, if your remote has no rewind button |
 | OK, then Record | Record what you're watching |
-| OK on a later show in the guide | Schedule it to record |
+| OK on a later show in the guide | Record it or get a reminder |
 | Hold OK on a channel in the guide | Record it, or add it to favorites |
 | Up from the top row of posters | Search or sort movies and series |
 | Right past the last poster in a row | Jump to a letter |
@@ -72,6 +73,7 @@ DVR is off until you want it. Go to **Settings**, then **DVR**, and choose where
 - **Davis TV is only the player.** It doesn't come with any channels, movies or subscriptions. You need your own IPTV service that gives you an Xtream Codes login, a portal and MAC address (Stalker or MAG), or an M3U link.
 - Pause, rewind and recording work on most live channels, but a few stream types don't support them.
 - Recording one channel while watching another uses two of your provider's streams.
+- **Reminders** are in **Settings**, then **Reminders**. You can pick how early they show up, and whether the channel changes by itself. To see them while you're in another app, allow **Pop up over other apps** there.
 - **To add another playlist,** go to **Settings**, then **Playlists**. Once you have two, a **Playlists** button shows up in the menu.
 - Something not working? Go to **Settings**, then **Report a problem**. The report doesn't include your login.
 - Want YouTube in the same app? Get [SmartTube + Davis TV](https://github.com/davis422/davis-tv-smarttube). It can show a YouTube video and a channel at the same time.

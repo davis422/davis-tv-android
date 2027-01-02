@@ -1,7 +1,7 @@
 {
-  "version": "3.0.0",
-  "notes": "Save more than one playlist and switch between them without signing in again. Add one in Settings, then Playlists. You can also sign in with a portal and MAC address or an M3U link now.",
-  "url": "https://github.com/davis422/davis-tv-android/releases/download/v3.0.0/DavisTV-DVR-3.0.apk",
-  "sha256": "957455c5d44c31237fcc89037b5fcf085704c50057908b04356c5d89c5a1a5c1",
-  "size": 9090897
+  "version": "3.1.0",
+  "notes": "Reminders are here. Pick a later show in the guide and choose Remind me. It tells you when the show is starting and changes the channel for you, or asks first if you turn that off. See them all in Settings, then Reminders.",
+  "url": "https://github.com/davis422/davis-tv-android/releases/download/v3.1.0/DavisTV-DVR-3.1.apk",
+  "sha256": "8d86766aef94874e5b4eaa1aaaa29be37b60b4e30f3be514398660ca0106f765",
+  "size": 9107352
 }
