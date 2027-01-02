@@ -1,7 +1,7 @@
 {
-  "version": "2.6.0",
-  "notes": "When a channel goes down, it tries five times, tells you what's wrong, and keeps checking every 10 minutes until it's back.",
-  "url": "https://github.com/davis422/davis-tv-android/releases/download/v2.6.0/DavisTV-DVR-2.6.apk",
-  "sha256": "08a0dff143eee9cb3bb021bf4eda12a8ab0d135b83e2282f4b0bd355ff280b34",
-  "size": 9058059
+  "version": "3.0.0",
+  "notes": "Save more than one playlist and switch between them without signing in again. Add one in Settings, then Playlists. You can also sign in with a portal and MAC address or an M3U link now.",
+  "url": "https://github.com/davis422/davis-tv-android/releases/download/v3.0.0/DavisTV-DVR-3.0.apk",
+  "sha256": "957455c5d44c31237fcc89037b5fcf085704c50057908b04356c5d89c5a1a5c1",
+  "size": 9090897
 }

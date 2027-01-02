@@ -15,8 +15,9 @@ Davis TV turns your IPTV subscription into a proper TV experience on an NVIDIA S
 - **Pause and rewind live TV.** Turn on DVR and never miss a play.
 - **Record it, now or later.** Pick a show in the guide and it records by itself. Save to the box, a USB drive, or a shared folder on a PC or NAS at home.
 - **Only the channels you care about.** Pick the categories you want and hide the rest.
+- **More than one playlist.** Save as many as you want and switch without signing in again. Each keeps its own favorites, categories and guide.
 - **Movies and series too.** A to Z, with search, sorting and a quick jump to any letter. Pick up where you left off.
-- **Type on your phone.** Enter your login on your phone instead of hunting for letters with the remote.
+- **Type on your phone.** Scan the QR code on the screen and paste your login from your phone instead of hunting for letters with the remote.
 - **Brings dead channels back.** If a channel goes down, it tries five times, then checks again every 10 minutes until it's back, even with nobody home.
 - **Updates itself.** When there's a new version, it downloads right from the app.
 
@@ -40,7 +41,7 @@ Davis TV turns your IPTV subscription into a proper TV experience on an NVIDIA S
 
 1. Get the APK from the [latest release](https://github.com/davis422/davis-tv-android/releases/latest) onto your box, with a USB stick or an app like Downloader, and open it.
 2. If Android asks, allow installs from the app you opened it with.
-3. Sign in with the Xtream Codes login from your IPTV provider: server, username and password.
+3. Sign in with what your provider gave you: an Xtream Codes login (server, username and password), a portal address and MAC address, or an M3U playlist link.
 4. Pick your categories and start watching.
 
 ## DVR
@@ -66,8 +67,9 @@ DVR is off until you want it. Go to **Settings**, then **DVR**, and choose where
 
 ## Good to know
 
-- **Davis TV is only the player.** It doesn't come with any channels, movies or subscriptions. You need your own IPTV service that gives you an Xtream Codes login.
+- **Davis TV is only the player.** It doesn't come with any channels, movies or subscriptions. You need your own IPTV service that gives you an Xtream Codes login, a portal and MAC address (Stalker or MAG), or an M3U link.
 - Pause, rewind and recording work on most live channels, but a few stream types don't support them.
 - Recording one channel while watching another uses two of your provider's streams.
+- **To add another playlist,** go to **Settings**, then **Playlists**. Once you have two, a **Playlists** button shows up in the menu.
 - Something not working? Go to **Settings**, then **Report a problem**. The report doesn't include your login.
 - On a Windows PC? Get [Davis TV for Windows](https://github.com/davis422/davis-tv). On your phone? Get [Davis TV for Android phones](https://github.com/davis422/davis-tv-phone).
